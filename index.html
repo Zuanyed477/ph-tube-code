@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PH-TUBE</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+<header>
+    <nav class="w-11/12 mx-auto flex justify-between border-b-2 border-[#17171720] py-4 mt-3">
+        <div class="logo">
+            <img class="w-[120px]" src="asate/Logo.png" alt="">
+        </div>
+        <div class="sort">
+            <button class=" btn">Sort by view</button>
+        </div>
+        <div class="blogs">
+            <button class=" btn bg-red-500 text-white">Blogs</button>
+        </div>
+
+    </nav>
+</header>
+<nav id="categor-continer" class="flex py-5 justify-center gap-4">
+    <button onclick="loadVideos()" class="btn btn-sm">All</button>
+
+</nav>
+<section class="w-11/12 mx-auto grid grid-cols-4 gap-5" id="videos-container">
+
+<div class="col-span-4 flex flex-col justify-center items-center gap-4 py-18">
+    <img src="./asate/Icon.png" alt="">
+    <h2 class="text-2xl font-bold">Oops!! Sorry, There is no content here</h2>
+</div>
+
+
+    
+</section>
+
+<script src="script/index.js"></script>
+</body>
+</html>
